@@ -2,7 +2,7 @@ use std::process::Command;
 
 //standalone function that filters out loopback (lo)
 // from /sys/class/net
-fn list_interfaces() -> Vec<String>
+pub fn list_interfaces() -> Vec<String>
 {
     //declare empty vector
     let mut vector_of_interfaces :Vec<String> = Vec::new();
@@ -25,18 +25,10 @@ fn list_interfaces() -> Vec<String>
                 vector_of_interfaces.push(line.to_string());
             }
         }
-        vector_of_interfaces
     }
     //error handling
     //directory only contains lo (empty vec)
     //the main dir is unavailable (empty vec)
     //dir reading failures do not cause crashes
-    else
-    {
-        //Err(String::from_utf8_lossy(&output_of_command.stderr).to_string());
-        vector_of_interfaces
-    }
-
-
-
+    vector_of_interfaces
 }

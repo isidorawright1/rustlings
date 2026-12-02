@@ -1,0 +1,1 @@
+/home/isidorawright/rustlings/netlan-tui/target/debug/netlan-tui: /home/isidorawright/rustlings/netlan-tui/src/app.rs /home/isidorawright/rustlings/netlan-tui/src/main.rs /home/isidorawright/rustlings/netlan-tui/src/network.rs /home/isidorawright/rustlings/netlan-tui/src/ui.rs
