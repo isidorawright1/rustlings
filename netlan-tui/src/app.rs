@@ -19,6 +19,8 @@ pub struct AppState {
     pub gateway: String,
     pub nameservers: String,
     pub config_idx: usize,
+    //status validation message
+    pub status_msg: String,
 }
 
 impl AppState {
@@ -33,6 +35,7 @@ impl AppState {
             gateway: String::new(),
             nameservers: String::new(),
             config_idx: 0,
+            status_msg: String::from("[Tab] Switch Panels | [Enter] Apply (try)")
         }
     }
 
@@ -129,9 +132,13 @@ pub fn run(mut terminal: DefaultTerminal) -> io::Result<()> {
 
                 //apply the configuration is Enter is pressed
                 KeyCode::Enter => {
-                    test_netplan_config();
+                    match test_netplan_config() {
+                        Ok(msg) => state.status_msg = msg,
+                        Err(e) => state.status_msg = format!("Netplan apply failed: {e}"),
+                    }
                 }
 
+                //default
                 _ => {}
             }
         }

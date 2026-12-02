@@ -187,6 +187,8 @@ pub fn render(frame: &mut Frame, app_state: &AppState) {
     frame.render_widget(preview_widget, outer_layout[2]);
 
     //status and legend for keys
-    frame.render_widget(Paragraph::new("Status").block(Block::default().borders(Borders::ALL)), outer_layout[3]);
+    let status_widget = Paragraph::new(app_state.status_msg.as_str())
+        .block(Block::default().borders(Borders::ALL).title("Status"));
+    frame.render_widget(status_widget, outer_layout[3]);
 }
 

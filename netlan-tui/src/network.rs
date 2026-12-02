@@ -20,7 +20,8 @@ pub fn list_interfaces() -> Vec<String>
         //let interfaces_vec :Vec<String> = interfaces.map(|s| s.to_string()).collect();
         for line in stdout.lines()
         {
-            if !line.contains("lo")
+            //only want to skip "lo" but not something that may contain "lo"
+            if !line.trim().is_empty() && line.trim() != "lo"
             {
                 vector_of_interfaces.push(line.to_string());
             }
