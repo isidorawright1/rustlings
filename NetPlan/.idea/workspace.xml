@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="CargoProjects">
+    <cargoProject FILE="$PROJECT_DIR$/../Cargo.toml">
+      <package file="$PROJECT_DIR$/..">
+        <feature name="default" enabled="true" />
+      </package>
+    </cargoProject>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fef496dd-1e80-4d1e-b07d-66875d7c73a7" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../target/.rustc_info.json" beforeDir="false" afterPath="$PROJECT_DIR$/../target/.rustc_info.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-14fcdeff74326971/output-test-bin-lifetimes3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-20e74ded3eed356d/output-test-bin-generics2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-24aaed1d11dec3c1/output-test-bin-macros2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-4aad43558053572c/output-test-bin-lifetimes1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-4d65d1a0c59c0345/output-test-bin-traits1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-5c22045a536270e4/output-test-bin-tests1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-6742563af99fbfcb/output-test-bin-iterators5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-735cc5baa96a5a53/output-bin-macros4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-79adf63f8cd77be2/output-bin-options3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-7ccf7165298f5974/output-test-bin-traits5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-a4f957088bb39d8c/output-test-bin-generics1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-a5b9938142ed272e/output-bin-errors5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-b53f879ddcdcdbf5/output-test-bin-macros1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-ba339a2dc46ec009/output-test-bin-threads2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-bf067fb481269c9e/output-bin-iterators4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-c9124db53a2c3ea0/output-bin-errors3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-d69c06f118848240/output-test-bin-try_from_into" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-ec1256541530402a/output-test-bin-cow1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-f6e7680ac5770f4d/output-test-bin-arc1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/.fingerprint/exercises-fa6b7b8f7819ef7e/output-bin-iterators5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/arc1-2nqwd2xnpepa2/s-hkhkaoeyqe-178cj6t-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/arc1-2nqwd2xnpepa2/s-hkhkaoeyqe-178cj6t.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/arc1-2q3ggxsnfgkjc/s-hk04hni7ij-00rp22p-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/arc1-2q3ggxsnfgkjc/s-hk04hni7ij-00rp22p.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/as_ref_mut-3icsun8d0etbz/s-hkhka0jm5m-0zp81dp-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/as_ref_mut-3icsun8d0etbz/s-hkhka0jm5m-0zp81dp.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/as_ref_mut-3icsun8d0etbz/s-hkhka3h6b6-0k9m9i5-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/as_ref_mut-3icsun8d0etbz/s-hkhka3h6b6-0k9m9i5.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-14x7lz70ig8nj/s-hkhk9hnpo6-0lomoi2-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-14x7lz70ig8nj/s-hkhk9hnpo6-0lomoi2.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-3svt4na807e3w/s-hkhka0jlwv-126onew-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-3svt4na807e3w/s-hkhka0jlwv-126onew.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-3svt4na807e3w/s-hkhka37otk-1fzbhio-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-3svt4na807e3w/s-hkhka37otk-1fzbhio.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-3svt4na807e3w/s-hkhka3gez2-02x1p7p-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/box1-3svt4na807e3w/s-hkhka3gez2-02x1p7p.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/cow1-36erfopm9zbcx/s-hkhkaofp58-0u067dk-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/cow1-36erfopm9zbcx/s-hkhkaofp58-0u067dk.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors2-142zyla4bctat/s-hkhk9os85k-0nnjjqd-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors2-142zyla4bctat/s-hkhk9os85k-0nnjjqd.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors2-365v7qlphnzag/s-hkhka0jm7v-0ieo8nl-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors2-365v7qlphnzag/s-hkhka0jm7v-0ieo8nl.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors3-23eo5av7ci378/s-hkhka0jspl-14hlz05-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors3-23eo5av7ci378/s-hkhka0jspl-14hlz05.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors3-23eo5av7ci378/s-hkhka36r2u-0mjdr1o-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors3-23eo5av7ci378/s-hkhka36r2u-0mjdr1o.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors5-0y0dp6rjmh3qb/s-hkhka0kzpk-00bhn0w-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/errors5-0y0dp6rjmh3qb/s-hkhka0kzpk-00bhn0w.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/from_into-2qf76l5m1j56z/s-hkhka386zn-0odwh8n-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/from_into-2qf76l5m1j56z/s-hkhka386zn-0odwh8n.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/from_str-04bofx7vb0c5q/s-hkhk98k2d6-0i1a1tr-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/from_str-04bofx7vb0c5q/s-hkhk98k2d6-0i1a1tr.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/generics1-0botdv4j72yxs/s-hkhk9putp2-0zprhr8-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/generics1-0botdv4j72yxs/s-hkhk9putp2-0zprhr8.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/generics1-15zh2ozbvrv5t/s-hkhkaof08b-03q6jyh-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/generics1-15zh2ozbvrv5t/s-hkhkaof08b-03q6jyh.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/generics2-00p2u20hfgma4/s-hkhkaog7wq-0aklxgo-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/generics2-00p2u20hfgma4/s-hkhkaog7wq-0aklxgo.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators1-14edh3low6nbu/s-hkhka0k70d-0xrhksl-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators1-14edh3low6nbu/s-hkhka0k70d-0xrhksl.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators2-2wauvahopkzhb/s-hkhk96p956-0igkpxg-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators2-2wauvahopkzhb/s-hkhk96p956-0igkpxg.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators2-2wauvahopkzhb/s-hkhk98jcon-0xgl0f2-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators2-2wauvahopkzhb/s-hkhk98jcon-0xgl0f2.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators4-3q8gmsg049k9i/s-hkhka0kbdx-0bheim5-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators4-3q8gmsg049k9i/s-hkhka0kbdx-0bheim5.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators5-3iw3xoq57fsfd/s-hkhkaogfwd-0hy5rk9-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/iterators5-3iw3xoq57fsfd/s-hkhkaogfwd-0hy5rk9.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes1-03vk2bs5zwm14/s-hkhkaoex0z-1ithaup-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes1-03vk2bs5zwm14/s-hkhkaoex0z-1ithaup.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes2-1oqbxrdh5bj5e/s-hkhk9oh6md-0ijwlhb-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes2-1oqbxrdh5bj5e/s-hkhk9oh6md-0ijwlhb.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes3-0f3xi56059msa/s-hkhkaoet8p-0dakrjc-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes3-0f3xi56059msa/s-hkhkaoet8p-0dakrjc.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes3-0yt99fg8z7yd6/s-hk7tuyv9z6-1ct5g5z-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/lifetimes3-0yt99fg8z7yd6/s-hk7tuyv9z6-1ct5g5z.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/macros2-0ou4wu4ysycu0/s-hkhkaoffo5-1fsnupr-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/macros2-0ou4wu4ysycu0/s-hkhkaoffo5-1fsnupr.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/macros2-1q4ssdfblnvv5/s-hkhk9hov6z-1g2n096-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/macros2-1q4ssdfblnvv5/s-hkhk9hov6z-1g2n096.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/macros3-2300arkjvebfx/s-hkhk9hcynd-0zqc0yd-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/macros3-2300arkjvebfx/s-hkhk9hcynd-0zqc0yd.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/options1-3looz4b6js3t8/s-hkhka3hazq-0dvpd87-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/options1-3looz4b6js3t8/s-hkhka3hazq-0dvpd87.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/options2-1vt4mf5q79drq/s-hkhka36ym1-1nriq2p-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/options2-1vt4mf5q79drq/s-hkhka36ym1-1nriq2p.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/quiz2-2u5wmclz7ttuv/s-hkhka37s7h-1rbon8n-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/quiz2-2u5wmclz7ttuv/s-hkhka37s7h-1rbon8n.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/quiz3-2znbv7bkf720c/s-hkhka376zj-19518dx-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/quiz3-2znbv7bkf720c/s-hkhka376zj-19518dx.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/tests1-0a38unpcfk388/s-hkhkaofiqw-0gvl2pe-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/tests1-0a38unpcfk388/s-hkhkaofiqw-0gvl2pe.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/tests2-1i9pe9389u7fq/s-hkhka0jvl5-1f4cd9a-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/tests2-1i9pe9389u7fq/s-hkhka0jvl5-1f4cd9a.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/tests3-2p7ni715gszub/s-hkhk9oswzo-0lbvj1w-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/tests3-2p7ni715gszub/s-hkhk9oswzo-0lbvj1w.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads1-01rvjy5hq007p/s-hkhka0jzav-1qjl81s-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads1-01rvjy5hq007p/s-hkhka0jzav-1qjl81s.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads1-01rvjy5hq007p/s-hkhka36osp-1i6ny01-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads1-01rvjy5hq007p/s-hkhka36osp-1i6ny01.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads2-14wi6csuv75i8/s-hkhkaofu3y-1tmcu1z-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads2-14wi6csuv75i8/s-hkhkaofu3y-1tmcu1z.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads2-1dq6d135xc3d9/s-hk7tuyvuo1-15pwhmb-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads2-1dq6d135xc3d9/s-hk7tuyvuo1-15pwhmb.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads3-2f2dk3tnlonjl/s-hkhka3i9zw-1by6i76-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads3-2f2dk3tnlonjl/s-hkhka3i9zw-1by6i76.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads3-3ptr7rrl4psck/s-hkhk9oi9zo-1shb4ut-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/threads3-3ptr7rrl4psck/s-hkhk9oi9zo-1shb4ut.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits1-0b0nck5of500m/s-hkhk9hoqlw-0dfieqg-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits1-0b0nck5of500m/s-hkhk9hoqlw-0dfieqg.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits1-1mwi3xecph39r/s-hkhkaofjlo-1hcmfho-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits1-1mwi3xecph39r/s-hkhkaofjlo-1hcmfho.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits2-26sge03ss2iaw/s-hkhka3gfvn-0nou32z-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits2-26sge03ss2iaw/s-hkhka3gfvn-0nou32z.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits3-05okvkffxqi5g/s-hkhka0jh2k-0qandp2-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits3-05okvkffxqi5g/s-hkhka0jh2k-0qandp2.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits3-2zk1l50f7usom/s-hkhk9hnvdw-179inq8-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits3-2zk1l50f7usom/s-hkhk9hnvdw-179inq8.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits4-1t1ps4e2oiwi8/s-hkhk9osdyr-1epsnyz-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits4-1t1ps4e2oiwi8/s-hkhk9osdyr-1epsnyz.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits4-2y35eyq69y04u/s-hkhkaofmve-01pmxlq-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits4-2y35eyq69y04u/s-hkhkaofmve-01pmxlq.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits5-0auds45oq4yv8/s-hkhkaofzkz-0cev1ry-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/traits5-0auds45oq4yv8/s-hkhkaofzkz-0cev1ry.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/try_from_into-0rp0qbyd70a4l/s-hkhk9puil5-0b0cg1w-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/try_from_into-0rp0qbyd70a4l/s-hkhk9puil5-0b0cg1w.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/try_from_into-1d6h2jslb9llg/s-hkhkaofb0m-0xs9q6g-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/try_from_into-1d6h2jslb9llg/s-hkhkaofb0m-0xs9q6g.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/using_as-0mrj0h5ubz3sy/s-hkhka37eug-0b1bis8-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/debug/incremental/using_as-0mrj0h5ubz3sy/s-hkhka37eug-0b1bis8.lock" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="OY2u0RL9" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3KwAuPwZJ8gqGFsnkAiMPbv8JpB" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.rust.reset.selective.auto.import&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/isidorawright/rustlings/netlan-tui&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.cargo.project.model.PROJECT_DISCOVERY&quot;: &quot;true&quot;,
+    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="Run" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="command" value="run --package NetPlan --bin NetPlan" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="RustProjectSettings">
+    <option name="toolchainHomeDirectory" value="$USER_HOME$/.cargo/bin" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fef496dd-1e80-4d1e-b07d-66875d7c73a7" name="Changes" comment="" />
+      <created>1792458478156</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792458478156</updated>
+      <workItem from="1792458479318" duration="417000" />
+      <workItem from="1794275167010" duration="654000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
